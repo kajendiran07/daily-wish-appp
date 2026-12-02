@@ -1,0 +1,14 @@
+{
+  "name": "daily-wish-app",
+  "version": "2.0.0",
+  "description": "Daily Wish - 1,000 Offline Bilingual Wishes Android App",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static web assets ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}
